@@ -8,4 +8,5 @@ enum Role: string
     case TEACHER = 'teacher';
     case STAFF = 'staff';
     case ADMIN = 'admin';
+    case OTHER = 'other';
 }
